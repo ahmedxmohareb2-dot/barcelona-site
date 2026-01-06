@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>FC Barcelona - Ahmed Ali Mohareb</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            color: white;
+            background: linear-gradient(-45deg, #004080, #1c2c5c, #ff0000, #ffcc00);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            text-align: center;
+        }
+        @keyframes gradientBG {
+            0% {background-position:0% 50%;}
+            50% {background-position:100% 50%;}
+            100% {background-position:0% 50%;}
+        }
+        .logo { width: 120px; margin-top: 15px; }
+        h1 { color: #ffcc00; font-size: 45px; margin: 10px 0; }
+        .news-bar { background-color: #004080; color: #ffcc00; padding: 8px 0; font-size: 18px; overflow: hidden; }
+        .news-bar marquee { color: #ffcc00; }
+        button { padding: 10px 20px; margin: 20px; background-color: #ffcc00; color: #004080; border: none; border-radius: 10px; font-size: 18px; cursor: pointer; transition: 0.3s; }
+        button:hover { background-color: #e6b800; }
+        table { width: 90%; margin: auto; border-collapse: collapse; box-shadow: 0 5px 15px rgba(0,0,0,0.3); margin-bottom: 30px; }
+        table th, table td { padding: 10px; border: 1px solid #003366; text-align: center; }
+        table th { background-color: #004080; color: white; font-size: 18px; }
+        table tbody tr:nth-child(even) { background-color: #004080; }
+        table tbody tr:nth-child(odd) { background-color: #1c2c5c; }
+        table tbody tr:hover { background-color: #ffcc00; color: #004080; cursor: pointer; transition: 0.3s; }
+        .team-icon { width: 25px; vertical-align: middle; margin-right: 5px; border-radius: 50%; }
+        h2 { color: #ffcc00; margin-top: 30px; margin-bottom: 10px; }
+        .players { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin-bottom: 30px; }
+        .player-card { background-color: #004080; width: 140px; border-radius: 15px; padding: 10px; cursor: pointer; transition: 0.3s; }
+        .player-card:hover { background-color: #ffcc00; color: #004080; }
+        .player-card img { width: 100px; border-radius: 50%; margin-bottom: 5px; }
+        .player-card p { margin: 2px 0; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <img src="https://upload.wikimedia.org/wikipedia/en/4/47/FC_Barcelona_%28crest%29.svg" class="logo">
+    <h1>FC Barcelona</h1>
+
+    <div class="news-bar">
+        <marquee>
+            أخبار برشلونة 2026: برشلونة يستعد لمواجهة ريال مدريد | المدرب يعلن تشكيل الفريق | مباريات الدوري الإسباني في ذروتها | برشلونة يحقق انتصارات قوية! | الموقع من إنشاء: ahmed ali mohareb
+        </marquee>
+    </div>
+
+    <button onclick="alert('برشلونة أكتر من مجرد نادي!')">انقر هنا</button>
+
+    <h2>جدول مباريات برشلونة القادمة</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>التاريخ</th>
+                <th>المباراة</th>
+                <th>الوقت</th>
+                <th>المكان</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr onclick="showMatchDetails('برشلونة × أتلتيك بلباو', 'كامب نو', '9:00 مساءً', '2-1')">
+                <td>07 يناير 2026</td>
+                <td><img src="https://upload.wikimedia.org/wikipedia/en/4/47/FC_Barcelona_%28crest%29.svg" class="team-icon"> برشلونة × <img src="https://upload.wikimedia.org/wikipedia/en/3/3c/Athletic_Club_logo.svg" class="team-icon"> أتلتيك بلباو</td>
+                <td>9:00 مساءً</td>
+                <td>كامب نو</td>
+            </tr>
+            <tr onclick="showMatchDetails('ريال سوسييداد × برشلونة', 'Anoeta Stadium', '8:30 مساءً', '1-3')">
+                <td>18 يناير 2026</td>
+                <td><img src="https://upload.wikimedia.org/wikipedia/en/f/fc/Real_Sociedad_logo.svg" class="team-icon"> ريال سوسييداد × <img src="https://upload.wikimedia.org/wikipedia/en/4/47/FC_Barcelona_%28crest%29.svg" class="team-icon"> برشلونة</td>
+                <td>8:30 مساءً</td>
+                <td>Anoeta Stadium</td>
+            </tr>
+            <tr onclick="showMatchDetails('برشلونة × ريال أوفييدو', 'كامب نو', '9:30 مساءً', '2-0')">
+                <td>25 يناير 2026</td>
+                <td><img src="https://upload.wikimedia.org/wikipedia/en/4/47/FC_Barcelona_%28crest%29.svg" class="team-icon"> برشلونة × <img src="https://upload.wikimedia.org/wikipedia/en/3/3c/Real_Oviedo_logo.svg" class="team-icon"> ريال أوفييدو</td>
+                <td>9:30 مساءً</td>
+                <td>كامب نو</td>
+            </tr>
+            <tr onclick="showMatchDetails('إلش × برشلونة', 'Municipal Stadium', '9:00 مساءً', '0-3')">
+                <td>01 فبراير 2026</td>
+                <td><img src="https://upload.wikimedia.org/wikipedia/en/7/7c/Elche_CF_logo.svg" class="team-icon"> إلش × <img src="https://upload.wikimedia.org/wikipedia/en/4/47/FC_Barcelona_%28crest%29.svg" class="team-icon"> برشلونة</td>
+                <td>9:00 مساءً</td>
+                <td>Municipal Stadium</td>
+            </tr>
+            <tr onclick="showMatchDetails('برشلونة × مايوركا', 'كامب نو', '8:30 مساءً', '2-1')">
+                <td>08 فبراير 2026</td>
+                <td><img src="https://upload.wikimedia.org/wikipedia/en/4/47/FC_Barcelona_%28crest%29.svg" class="team-icon"> برشلونة × <img src="https://upload.wikimedia.org/wikipedia/en/f/f4/RCD_Mallorca_logo.svg" class="team-icon"> مايوركا</td>
+                <td>8:30 مساءً</td>
+                <td>كامب نو</td>
+            </tr>
+            <tr onclick="showMatchDetails('جيرونا × برشلونة', 'Estadi Montilivi', '9:00 مساءً', '1-2')">
+                <td>15 فبراير 2026</td>
+                <td><img src="https://upload.wikimedia.org/wikipedia/en/4/47/Girona_FC_logo.svg" class="team-icon"> جيرونا × <img src="https://upload.wikimedia.org/wikipedia/en/4/47/FC_Barcelona_%28crest%29.svg" class="team-icon"> برشلونة</td>
+                <td>9:00 مساءً</td>
+                <td>Estadi Montilivi</td>
+            </tr>
+            <tr onclick="showMatchDetails('برشلونة × ليفانتي', 'كامب نو', '9:00 مساءً', '3-0')">
+                <td>22 فبراير 2026</td>
+                <td><img src="https://upload.wikimedia.org/wikipedia/en/4/47/FC_Barcelona_%28crest%29.svg" class="team-icon"> برشلونة × <img src="https://upload.wikimedia.org/wikipedia/en/0/0b/Levante_UD_logo.svg" class="team-icon"> ليفانتي</td>
+                <td>9:00 مساءً</td>
+                <td>كامب نو</td>
+            </tr>
+            <tr onclick="showMatchDetails('برشلونة × فياريال', 'كامب نو', '9:30 مساءً', '2-2')">
+                <td>01 مارس 2026</td>
+                <td><img src="https://upload.wikimedia.org/wikipedia/en/4/47/FC_Barcelona_%28crest%29.svg" class="team-icon"> برشلونة × <img src="https://upload.wikimedia.org/wikipedia/en/5/55/Villarreal_CF_logo.svg" class="team-icon"> فياريال</td>
+                <td>9:30 مساءً</td>
+                <td>كامب نو</td>
+            </tr>
+            <tr onclick="showMatchDetails('أتلتيك بيلباو × برشلونة', 'San Mamés', '9:00 مساءً', '1-3')">
+                <td>08 مارس 2026</td>
+                <td><img src="https://upload.wikimedia.org/wikipedia/en/3/3c/Athletic_Club_logo.svg" class="team-icon"> أتلتيك بيلباو × <img src="https://upload.wikimedia.org/wikipedia/en/4/47/FC_Barcelona_%28crest%29.svg" class="team-icon"> برشلونة</td>
+                <td>9:00 مساءً</td>
+                <td>San Mamés</td>
+            </tr>
+            <tr onclick="showMatchDetails('برشلونة × إشبيلية', 'كامب نو', '9:00 مساءً', '2-1')">
+                <td>15 مارس 2026</td>
+                <td><img src="https://upload.wikimedia.org/wikipedia/en/4/47/FC_Barcelona_%28crest%29.svg" class="team-icon"> برشلونة × <img src="https://upload.wikimedia.org/wikipedia/en/6/6e/Sevilla_FC_logo.svg" class="team-icon"> إشبيلية</td>
+                <td>9:00 مساءً</td>
+                <td>كامب نو</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>لاعبو برشلونة 2026</h2>
+    <h3>الأساسيين</h3>
+    <div class="players">
+        <div class="player-card" onclick="showPlayerDetails('Joan García', 13, 'حارس مرمى', 'إسبانيا')">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Joan_Garcia_2022.jpg/120px-Joan_Garcia_2022.jpg" alt="Joan García">
+            <p>Joan García</p>
+            <p>#13</p>
+        </div>
+        <div class="player-card" onclick="showPlayerDetails('Alejandro Balde', 3, 'مدافع', 'إسبانيا')">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Alejandro_Balde_2022.jpg/120px-Alejandro_Balde_2022.jpg" alt="Balde">
+            <p>Alejandro Balde</p>
+            <p>#3</p>
+        </div>
+        <div class="player-card" onclick="showPlayerDetails('Ronald Araújo', 4, 'مدافع', 'أوروغواي')">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Ronald_Araujo_2022.jpg/120px-Ronald_Araujo_2022.jpg" alt="Araújo">
+            <p>Ronald Araújo</p>
+            <p>#4</p>
+        </div>
+        <div class="player-card" onclick="showPlayerDetails('Gavi', 6, 'وسط', 'إسبانيا')">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Gavi_in_2022.jpg/120px-Gavi_in_2022.jpg" alt="Gavi">
+            <p>Gavi</p>
+            <p>#6</p>
+        </div>
+        <div class="player-card" onclick="showPlayerDetails('Pedri', 8, 'وسط', 'إسبانيا')">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Pedri_2022.jpg/120px-Pedri_2022.jpg" alt="Pedri">
+            <p>Pedri</p>
+            <p>#8</p>
+        </div>
+        <div class="player-card" onclick="showPlayerDetails('Robert Lewandowski', 9, 'مهاجم', 'بولندا')">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Robert_Lewandowski_2022.jpg/120px-Robert_Lewandowski_2022.jpg" alt="Lewandowski">
+            <p>Robert Lewandowski</p>
+            <p>#9</p>
+        </div>
+        <div class="player-card" onclick="showPlayerDetails('Lamine Yamal', 10, 'جناح', 'إسبانيا')">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Lamine_Yamal_2023.jpg/120px-Lamine_Yamal_2023.jpg" alt="Lamine Yamal">
+            <p>Lamine Yamal</p>
+            <p>#10</p>
+        </div>
+        <div class="player-card" onclick="showPlayerDetails('Ferran Torres', 7, 'مهاجم', 'إسبانيا')">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Ferran_Torres_2022.jpg/120px-Ferran_Torres_2022.jpg" alt="Ferran Torres">
+            <p>Ferran Torres</p>
+            <p>#7</p>
+        </div>
+    </div>
+
+    <h3>البدلاء</h3>
+    <div class="players">
+        <div class="player-card" onclick="showPlayerDetails('Raphinha', 11, 'جناح', 'البرازيل')">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Raphinha_2022.jpg/120px-Raphinha_2022.jpg" alt="Raphinha">
+            <p>Raphinha</p>
+            <p>#11</p>
+        </div>
+        <div class="player-card" onclick="showPlayerDetails('Marcus Rashford', 14, 'مهاجم', 'إنجلترا')">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Marcus_Rashford_2022.jpg/120px-Marcus_Rashford_2022.jpg" alt="Rashford">
+            <p>Marcus Rashford</p>
+            <p>#14</p>
+        </div>
+        <div class="player-card" onclick="showPlayerDetails('Andreas Christensen', 15, 'مدافع', 'الدنمارك')">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Andreas_Christensen_2022.jpg/120px-Andreas_Christensen_2022.jpg" alt="Christensen">
+            <p>Andreas Christensen</p>
+            <p>#15</p>
+        </div>
+        <div class="player-card" onclick="showPlayerDetails('Fermín López', 16, 'وسط', 'إسبانيا')">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Fermin_Lopez_2022.jpg/120px-Fermin_Lopez_2022.jpg" alt="Fermín López">
+            <p>Fermín López</p>
+            <p>#16</p>
+        </div>
+        <div class="player-card" onclick="showPlayerDetails('Marc Casadó', 17, 'وسط', 'إسبانيا')">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Marc_Casado_2022.jpg/120px-Marc_Casado_2022.jpg" alt="Marc Casadó">
+            <p>Marc Casadó</p>
+            <p>#17</p>
+        </div>
+        <div class="player-card" onclick="showPlayerDetails('Dani Olmo', 20, 'وسط/مهاجم', 'إسبانيا')">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Dani_Olmo_2022.jpg/120px-Dani_Olmo_2022.jpg" alt="Dani Olmo">
+            <p>Dani Olmo</p>
+            <p>#20</p>
+        </div>
+        <div class="player-card" onclick="showPlayerDetails('Frenkie de Jong', 21,
+        <div class="player-card" onclick="showPlayerDetails('Frenkie de Jong', 21, 'وسط', 'هولندا')">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Frenkie_de_Jong_2022.jpg/120px-Frenkie_de_Jong_2022.jpg" alt="Frenkie de Jong">
+            <p>Frenkie de Jong</p>
+            <p>#21</p>
+        </div>
+        <div class="player-card" onclick="showPlayerDetails('Marc Bernal', 22, 'وسط', 'إسبانيا')">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Marc_Bernal_2022.jpg/120px-Marc_Bernal_2022.jpg" alt="Marc Bernal">
+            <p>Marc Bernal</p>
+            <p>#22</p>
+        </div>
+        <div class="player-card" onclick="showPlayerDetails('Jules Koundé', 23, 'مدافع', 'فرنسا')">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Jules_Kounde_2022.jpg/120px-Jules_Kounde_2022.jpg" alt="Jules Koundé">
+            <p>Jules Koundé</p>
+            <p>#23</p>
+        </div>
+        <div class="player-card" onclick="showPlayerDetails('Eric García', 24, 'مدافع', 'إسبانيا')">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Eric_Garcia_2022.jpg/120px-Eric_Garcia_2022.jpg" alt="Eric García">
+            <p>Eric García</p>
+            <p>#24</p>
+        </div>
+        <div class="player-card" onclick="showPlayerDetails('Roony Bardghji', 28, 'مهاجم', 'الدنمارك')">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Roony_Bardghji_2023.jpg/120px-Roony_Bardghji_2023.jpg" alt="Roony Bardghji">
+            <p>Roony Bardghji</p>
+            <p>#28</p>
+        </div>
+    </div>
+
+    <script>
+        function showMatchDetails(match, stadium, time, score) {
+            alert(
+                "المباراة: " + match + "\n" +
+                "الملعب: " + stadium + "\n" +
+                "الوقت: " + time + "\n" +
+                "النتيجة المتوقعة: " + score
+            );
+        }
+
+        function showPlayerDetails(name, number, position, nationality) {
+            alert(
+                "الاسم: " + name + "\n" +
+                "رقم القميص: " + number + "\n" +
+                "المركز: " + position + "\n" +
+                "الجنسية: " + nationality
+            );
+        }
+    </script>
+</body>
+</html>
+<style>
+/* Responsive للموبايل والتابلت */
+@media (max-width: 768px) {
+    h1 { font-size: 30px; }
+    .news-bar { font-size: 16px; }
+    table { width: 100%; font-size: 14px; }
+    table th, table td { padding: 5px; }
+    .players { flex-direction: column; align-items: center; }
+    .player-card { width: 80%; }
+    .logo { width: 80px; }
+    button { font-size: 16px; padding: 8px 15px; }
+}
+</style>
